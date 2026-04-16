@@ -1,0 +1,369 @@
+.adminShell {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(14, 165, 233, 0.15), transparent 30%),
+        linear-gradient(180deg, #f5fbff 0%, #eef4f7 100%);
+}
+
+.adminSider {
+    padding: 20px 14px;
+    border-right: 1px solid rgba(148, 163, 184, 0.08);
+    box-shadow: 20px 0 50px rgba(15, 23, 42, 0.18);
+    position: sticky !important;
+    top: 0;
+    height: 100vh;
+    overflow: auto;
+}
+
+.brandBlock {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 8px 20px;
+}
+
+.brandMark {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+    color: #fff;
+    font-size: 20px;
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.28);
+}
+
+.brandTitle,
+.pageTitle,
+.dashboardHeroTitle {
+    margin: 0 !important;
+}
+
+.brandTitle {
+    color: #f8fafc !important;
+}
+
+.brandSubtitle {
+    color: rgba(226, 232, 240, 0.72);
+    font-size: 12px;
+}
+
+.siderSummary {
+    margin: 4px 6px 22px;
+    padding: 18px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, rgba(59, 130, 246, 0.24), rgba(15, 23, 42, 0.3));
+    border: 1px solid rgba(96, 165, 250, 0.18);
+}
+
+.siderSummaryTitle {
+    color: #ffffff !important;
+    margin-top: 12px !important;
+    margin-bottom: 8px !important;
+}
+
+.siderSummaryText {
+    color: rgba(226, 232, 240, 0.78);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.menuWrap {
+    padding: 0 4px;
+}
+
+.adminMenu {
+    background: transparent !important;
+    border-inline-end: none !important;
+}
+
+.adminMenu :global(.ant-menu-item),
+.adminMenu :global(.ant-menu-submenu-title) {
+    height: 48px !important;
+    line-height: 48px !important;
+    border-radius: 14px !important;
+    margin-bottom: 8px !important;
+}
+
+.siderFooter {
+    margin-top: 16px;
+    padding: 12px 6px 4px;
+}
+
+.siderFooterButton {
+    height: 44px;
+    border: 1px solid rgba(148, 163, 184, 0.18) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #e2e8f0 !important;
+}
+
+.adminMain {
+    background: transparent !important;
+}
+
+.adminHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 28px 12px;
+}
+
+.headerLeft,
+.headerRight,
+.profileButton,
+.healthRow,
+.heroMetricTop {
+    display: flex;
+    align-items: center;
+}
+
+.headerLeft {
+    gap: 12px;
+}
+
+.headerRight {
+    gap: 14px;
+}
+
+.headerIconButton,
+.headerCircleButton {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 14px !important;
+    background: rgba(255, 255, 255, 0.78) !important;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.breadcrumb {
+    margin-bottom: 2px;
+}
+
+.pageTitle {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+}
+
+.headerSearch {
+    width: min(32vw, 360px);
+}
+
+.headerSearch :global(.ant-input-affix-wrapper) {
+    border-radius: 14px;
+    height: 46px;
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    background: rgba(255, 255, 255, 0.82);
+}
+
+.profileButton {
+    gap: 12px;
+    min-width: 210px;
+    padding: 8px 10px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    cursor: pointer;
+}
+
+.profileAvatar {
+    background: linear-gradient(135deg, #0f766e 0%, #0ea5e9 100%) !important;
+}
+
+.profileText {
+    display: flex;
+    flex-direction: column;
+}
+
+.profileName {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.profileRole {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.adminContent {
+    padding: 8px 28px 28px;
+}
+
+.contentInner {
+    max-width: 1480px;
+}
+
+.dashboardStack,
+.healthList {
+    width: 100%;
+}
+
+.dashboardHero,
+.metricCard,
+.sectionCard {
+    overflow: hidden;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+}
+
+.dashboardHero {
+    position: relative;
+    background:
+        radial-gradient(circle at top right, rgba(56, 189, 248, 0.26), transparent 30%),
+        linear-gradient(135deg, #0f172a 0%, #0f766e 48%, #0ea5e9 100%);
+}
+
+.dashboardHero :global(.ant-card-body) {
+    padding: 30px;
+}
+
+.dashboardHeroTitle {
+    margin-top: 14px !important;
+    color: #ffffff !important;
+    font-size: clamp(1.8rem, 4vw, 2.8rem) !important;
+}
+
+.dashboardHeroText {
+    color: rgba(255, 255, 255, 0.82) !important;
+    max-width: 720px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.heroMetricPanel {
+    padding: 24px;
+    border-radius: 26px;
+    background: rgba(15, 23, 42, 0.34);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+}
+
+.heroMetricTop,
+.healthRow {
+    justify-content: space-between;
+}
+
+.heroMetricLabel,
+.heroMetricHint {
+    color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.heroMetricValue {
+    margin: 12px 0 4px !important;
+    color: #ffffff !important;
+}
+
+.metricCard :global(.ant-card-body),
+.sectionCard :global(.ant-card-body) {
+    padding: 24px;
+}
+
+.metricCard :global(.ant-statistic-content) {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.quickActionLink {
+    display: block;
+    color: inherit;
+}
+
+.quickActionCard {
+    height: 100%;
+    min-height: 180px;
+    padding: 20px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbfd 100%);
+    border: 1px solid rgba(203, 213, 225, 0.75);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.quickActionCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 32px rgba(15, 23, 42, 0.08);
+    border-color: rgba(14, 165, 233, 0.45);
+}
+
+.quickActionIcon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(15, 118, 110, 0.18));
+    color: #0f766e;
+    font-size: 20px;
+}
+
+.activityIndex {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-weight: 700;
+}
+
+.insightBanner {
+    display: flex;
+    gap: 14px;
+    margin-top: 18px;
+    padding: 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #eff6ff 0%, #ecfeff 100%);
+    color: #0f172a;
+}
+
+.insightBanner svg {
+    font-size: 22px;
+    color: #0f766e;
+    margin-top: 4px;
+}
+
+.mobileDrawer :global(.ant-drawer-body) {
+    padding: 12px;
+}
+
+@media (max-width: 991px) {
+    .adminHeader {
+        padding: 18px 16px 8px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .headerRight {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .profileButton {
+        min-width: unset;
+        flex: 1;
+    }
+
+    .adminContent {
+        padding: 8px 16px 20px;
+    }
+
+    .dashboardHero :global(.ant-card-body) {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+    .pageTitle {
+        font-size: 1.5rem !important;
+    }
+
+    .profileRole {
+        display: none;
+    }
+}
